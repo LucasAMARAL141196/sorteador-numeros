@@ -11,6 +11,8 @@
   <img src="https://img.shields.io/badge/Projeto-Acad%C3%AAmico-blue?style=for-the-badge" alt="Projeto acadêmico">
 </p>
 
+🔗 **Acesse o projeto online:** [https://lucasamaral141196.github.io/sorteador-numeros/](https://lucasamaral141196.github.io/sorteador-numeros/)
+
 ---
 
 ## 📌 Sobre o projeto
